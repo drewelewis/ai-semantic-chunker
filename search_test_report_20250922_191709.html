@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure AI Search Test Report</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1, h2, h3 { color: #2c3e50; }
+        .header { text-align: center; border-bottom: 2px solid #3498db; padding-bottom: 20px; margin-bottom: 30px; }
+        .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .metric-card { background: #ecf0f1; padding: 20px; border-radius: 8px; border-left: 4px solid #3498db; }
+        .metric-value { font-size: 2em; font-weight: bold; color: #2980b9; }
+        .metric-label { color: #7f8c8d; font-size: 0.9em; }
+        .results-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .results-table th, .results-table td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        .results-table th { background-color: #3498db; color: white; }
+        .quality-excellent { background-color: #d5f4e6; color: #27ae60; font-weight: bold; }
+        .quality-good { background-color: #fff3cd; color: #f39c12; font-weight: bold; }
+        .quality-fair { background-color: #fde2e4; color: #e74c3c; font-weight: bold; }
+        .quality-poor { background-color: #f8d7da; color: #dc3545; font-weight: bold; }
+        .index-section { margin: 30px 0; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 Azure AI Search Test Report</h1>
+            <p>Natural Language Query Performance Analysis</p>
+            <p><strong>Generated:</strong> 2025-09-22T19:17:09.772925</p>
+        </div>
+        
+        <div class="summary-grid">
+            <div class="metric-card">
+                <div class="metric-value">47</div>
+                <div class="metric-label">Total Test Queries</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.0%</div>
+                <div class="metric-label">Excellent Performance</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">0.0%</div>
+                <div class="metric-label">Good+ Performance</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">76.2%</div>
+                <div class="metric-label">Average Topic Coverage</div>
+            </div>
+        </div>
+        
+        <h2>📊 Index Performance Breakdown</h2>
+        
+        <div class="index-section">
+            <h3>🏢 Doing Business Index</h3>
+            <p><strong>Queries:</strong> 22 | 
+               <strong>Excellent:</strong> 0 | 
+               <strong>Good+:</strong> 0 | 
+               <strong>Topic Coverage:</strong> 70.9%</p>
+        </div>
+        
+        <div class="index-section">
+            <h3>💼 Loan Origination Index</h3>
+            <p><strong>Queries:</strong> 25 | 
+               <strong>Excellent:</strong> 0 | 
+               <strong>Good+:</strong> 0 | 
+               <strong>Topic Coverage:</strong> 80.8%</p>
+        </div>
+        
+        <h2>📋 Detailed Query Results</h2>
+        <table class="results-table">
+            <thead>
+                <tr>
+                    <th>Query</th>
+                    <th>Target Index</th>
+                    <th>Quality Rating</th>
+                    <th>Topic Coverage</th>
+                    <th>Use Case</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>I'm a new lender, what do I need to do to start selling loans to Fannie Mae?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>40.0%</td>
+                    <td>New lender getting started</td>
+                </tr>
+
+                <tr>
+                    <td>My loan got kicked back for a warranty issue, what happens now?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Dealing with loan defects</td>
+                </tr>
+
+                <tr>
+                    <td>Do I need errors and omissions insurance to work with Fannie Mae?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>60.0%</td>
+                    <td>Insurance requirements question</td>
+                </tr>
+
+                <tr>
+                    <td>Can I use a third party to process my loans?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>20.0%</td>
+                    <td>Outsourcing operations question</td>
+                </tr>
+
+                <tr>
+                    <td>What financial reports do I have to send to Fannie Mae?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>40.0%</td>
+                    <td>Ongoing compliance requirements</td>
+                </tr>
+
+                <tr>
+                    <td>How much fidelity bond coverage do I need as a seller?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Fidelity bond requirements</td>
+                </tr>
+
+                <tr>
+                    <td>What happens if Fannie Mae terminates my selling contract?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Contract termination consequences</td>
+                </tr>
+
+                <tr>
+                    <td>I want to become a servicer too, what's different from just selling?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Servicer vs seller distinctions</td>
+                </tr>
+
+                <tr>
+                    <td>Can I outsource my quality control function?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>20.0%</td>
+                    <td>QC outsourcing question</td>
+                </tr>
+
+                <tr>
+                    <td>What technology platforms does Fannie Mae require me to use?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>60.0%</td>
+                    <td>Technology requirements</td>
+                </tr>
+
+                <tr>
+                    <td>How often do I need to submit financial statements?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>20.0%</td>
+                    <td>Financial reporting frequency</td>
+                </tr>
+
+                <tr>
+                    <td>What are my representations and warranties as a seller?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Rep and warranty obligations</td>
+                </tr>
+
+                <tr>
+                    <td>Can Fannie Mae audit my loan files and operations?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Audit and examination rights</td>
+                </tr>
+
+                <tr>
+                    <td>What's the minimum net worth requirement to be a seller?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Net worth requirements</td>
+                </tr>
+
+                <tr>
+                    <td>How do I report a significant change in my business?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Change notification requirements</td>
+                </tr>
+
+                <tr>
+                    <td>What happens if I can't repurchase a defective loan?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Repurchase inability consequences</td>
+                </tr>
+
+                <tr>
+                    <td>Do I need to maintain a warehouse line of credit?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Warehouse credit requirements</td>
+                </tr>
+
+                <tr>
+                    <td>Can I sell my servicing rights to another company?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Servicing rights transfer</td>
+                </tr>
+
+                <tr>
+                    <td>What training does Fannie Mae require for my staff?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>60.0%</td>
+                    <td>Staff training requirements</td>
+                </tr>
+
+                <tr>
+                    <td>How do I get approved to sell HomeReady loans?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Product-specific approvals</td>
+                </tr>
+
+                <tr>
+                    <td>What's my liability if a borrower sues over loan defects?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>40.0%</td>
+                    <td>Legal liability questions</td>
+                </tr>
+
+                <tr>
+                    <td>Can I use automated valuation models instead of appraisals?</td>
+                    <td>Doing Business</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Valuation method alternatives</td>
+                </tr>
+
+                <tr>
+                    <td>This borrower wants to put down 5%, is that enough?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>60.0%</td>
+                    <td>Down payment adequacy question</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower is self-employed and doesn't have W-2s, what can I use?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Alternative income documentation</td>
+                </tr>
+
+                <tr>
+                    <td>Is this condo eligible for a Fannie Mae loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Property type eligibility question</td>
+                </tr>
+
+                <tr>
+                    <td>DU gave me an approve eligible, what docs do I need now?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Post-DU documentation requirements</td>
+                </tr>
+
+                <tr>
+                    <td>Can this borrower buy a second home with this income?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Second home purchase eligibility</td>
+                </tr>
+
+                <tr>
+                    <td>They want to cash out 80k in their refi, is that allowed?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Cash-out refinance limits</td>
+                </tr>
+
+                <tr>
+                    <td>The appraisal came in low, can I still do this loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Appraisal value impact on loan</td>
+                </tr>
+
+                <tr>
+                    <td>What's the debt-to-income limit for this loan program?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>DTI ratio requirements</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower has a bankruptcy from 3 years ago, can they qualify?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Credit history qualification question</td>
+                </tr>
+
+                <tr>
+                    <td>Do I need to escrow taxes and insurance on this loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>40.0%</td>
+                    <td>Escrow requirements question</td>
+                </tr>
+
+                <tr>
+                    <td>Can I approve a loan for someone with no credit score?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>No credit score borrower eligibility</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower's employment verification came back negative, now what?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Employment verification issues</td>
+                </tr>
+
+                <tr>
+                    <td>Is this manufactured home eligible for financing?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Manufactured home eligibility</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower wants to finance their closing costs, can they?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>20.0%</td>
+                    <td>Closing cost financing question</td>
+                </tr>
+
+                <tr>
+                    <td>What's the maximum loan amount I can approve in this county?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Loan limit question</td>
+                </tr>
+
+                <tr>
+                    <td>The property is in a flood zone, what do I need to do?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Flood zone property requirements</td>
+                </tr>
+
+                <tr>
+                    <td>Can I approve a loan with gift funds for the down payment?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Gift fund usage question</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower is getting divorced, can we still close this loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>40.0%</td>
+                    <td>Divorce impact on loan approval</td>
+                </tr>
+
+                <tr>
+                    <td>What documentation do I need for rental income?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Rental income documentation</td>
+                </tr>
+
+                <tr>
+                    <td>The property needs repairs, can I include that in the loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>0.0%</td>
+                    <td>Property repair financing</td>
+                </tr>
+
+                <tr>
+                    <td>How do I calculate income for a borrower with bonus pay?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Bonus income calculation</td>
+                </tr>
+
+                <tr>
+                    <td>The borrower wants to assume the existing mortgage, is that possible?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>60.0%</td>
+                    <td>Mortgage assumption question</td>
+                </tr>
+
+                <tr>
+                    <td>What's the minimum credit score for a conventional loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>80.0%</td>
+                    <td>Credit score requirements</td>
+                </tr>
+
+                <tr>
+                    <td>Can the borrower use retirement funds for their down payment?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Retirement fund usage</td>
+                </tr>
+
+                <tr>
+                    <td>The title report shows an easement, does that affect the loan?</td>
+                    <td>Loan Origination</td>
+                    <td class="quality-very-poor">Very Poor</td>
+                    <td>100.0%</td>
+                    <td>Title issue impact on loan</td>
+                </tr>
+
+            </tbody>
+        </table>
+        
+        <div style="margin-top: 40px; padding: 20px; background: #ecf0f1; border-radius: 8px;">
+            <h3>💡 Report Summary</h3>
+            <p>This report analyzes the performance of natural language queries against your Azure AI Search indexes. 
+               The quality ratings are based on Azure's search scores and topic coverage analysis.</p>
+            <p><strong>Quality Ratings:</strong> Excellent (≥3.0 score + ≥80% topics) | Good (≥2.0 + ≥60%) | Fair (≥1.0 + ≥40%) | Poor/Very Poor (lower)</p>
+        </div>
+    </div>
+</body>
+</html>

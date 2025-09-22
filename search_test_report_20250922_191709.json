@@ -1,0 +1,2015 @@
+{
+  "test_metadata": {
+    "timestamp": "2025-09-22T19:17:09.772925",
+    "total_queries": 47,
+    "test_type": "Natural Language Search Accuracy"
+  },
+  "summary_statistics": {
+    "overall": {
+      "total_tests": 47,
+      "excellent_performance": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "good_plus_performance": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "average_topic_coverage": 0.762
+    },
+    "by_index": {
+      "doing_business": {
+        "total_queries": 22,
+        "excellent_count": 0,
+        "good_plus_count": 0,
+        "avg_topic_coverage": 0.709
+      },
+      "loan_origination": {
+        "total_queries": 25,
+        "excellent_count": 0,
+        "good_plus_count": 0,
+        "avg_topic_coverage": 0.808
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "query": "I'm a new lender, what do I need to do to start selling loans to Fannie Mae?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.4,
+        "score_analysis": "Max: 0.027, Avg: 0.021",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.0265975221991539,
+            "page": 55,
+            "topics_found": [],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 2,
+            "score": 0.021685605868697166,
+            "page": 960,
+            "topics_found": [],
+            "title": "Mandatory Commitment Process "
+          },
+          {
+            "rank": 3,
+            "score": 0.020220842212438583,
+            "page": 235,
+            "topics_found": [],
+            "title": "Loan Eligibility "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "New lender getting started"
+    },
+    {
+      "query": "My loan got kicked back for a warranty issue, what happens now?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.030, Avg: 0.022",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.02982456237077713,
+            "page": 69,
+            "topics_found": [
+              "breach",
+              "repurchase"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          },
+          {
+            "rank": 2,
+            "score": 0.022722555324435234,
+            "page": 69,
+            "topics_found": [
+              "breach",
+              "repurchase",
+              "remedies"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          },
+          {
+            "rank": 3,
+            "score": 0.0203373022377491,
+            "page": 69,
+            "topics_found": [
+              "warranties"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Dealing with loan defects"
+    },
+    {
+      "query": "Do I need errors and omissions insurance to work with Fannie Mae?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.6,
+        "score_analysis": "Max: 0.033, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03279569745063782,
+            "page": 174,
+            "topics_found": [
+              "errors",
+              "omissions",
+              "insurance",
+              "fidelity bond"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.03201844170689583,
+            "page": 174,
+            "topics_found": [
+              "errors",
+              "omissions",
+              "insurance"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.0317540317773819,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Insurance requirements question"
+    },
+    {
+      "query": "Can I use a third party to process my loans?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.2,
+        "score_analysis": "Max: 0.032, Avg: 0.024",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03201844170689583,
+            "page": 174,
+            "topics_found": [
+              "third-party"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.027192983776330948,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.021954113617539406,
+            "page": 6,
+            "topics_found": [],
+            "title": "Personal Unsecured Loans "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Outsourcing operations question"
+    },
+    {
+      "query": "What financial reports do I have to send to Fannie Mae?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.4,
+        "score_analysis": "Max: 0.030, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.030180182307958603,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.02844163402915001,
+            "page": 174,
+            "topics_found": [
+              "reports"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.025652840733528137,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Ongoing compliance requirements"
+    },
+    {
+      "query": "How much fidelity bond coverage do I need as a seller?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 174,
+            "topics_found": [
+              "fidelity",
+              "bond",
+              "coverage",
+              "amount"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.03306011110544205,
+            "page": 174,
+            "topics_found": [
+              "fidelity",
+              "bond",
+              "coverage",
+              "amount"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.0320020467042923,
+            "page": 174,
+            "topics_found": [
+              "bond",
+              "coverage",
+              "amount"
+            ],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Fidelity bond requirements"
+    },
+    {
+      "query": "What happens if Fannie Mae terminates my selling contract?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 57,
+            "topics_found": [
+              "termination",
+              "contract"
+            ],
+            "title": "Lender Breach of Contract "
+          },
+          {
+            "rank": 2,
+            "score": 0.032522473484277725,
+            "page": 57,
+            "topics_found": [
+              "termination",
+              "contract"
+            ],
+            "title": "Lender Breach of Contract "
+          },
+          {
+            "rank": 3,
+            "score": 0.03205128386616707,
+            "page": 69,
+            "topics_found": [
+              "termination",
+              "contract",
+              "sanctions"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Contract termination consequences"
+    },
+    {
+      "query": "I want to become a servicer too, what's different from just selling?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 174,
+            "topics_found": [
+              "servicer"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.027492668479681015,
+            "page": 174,
+            "topics_found": [
+              "servicer"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.025624999776482582,
+            "page": 174,
+            "topics_found": [
+              "servicer",
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Servicer vs seller distinctions"
+    },
+    {
+      "query": "Can I outsource my quality control function?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.2,
+        "score_analysis": "Max: 0.031, Avg: 0.022",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.030886195600032806,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.030751174315810204,
+            "page": 55,
+            "topics_found": [],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 3,
+            "score": 0.01666666753590107,
+            "page": 609,
+            "topics_found": [],
+            "title": "Appraisal Quality Matters "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "QC outsourcing question"
+    },
+    {
+      "query": "What technology platforms does Fannie Mae require me to use?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.6,
+        "score_analysis": "Max: 0.033, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.03181818127632141,
+            "page": 174,
+            "topics_found": [
+              "technology",
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.024644946679472923,
+            "page": 98,
+            "topics_found": [
+              "requirements"
+            ],
+            "title": "Establishing Loan Files "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Technology requirements"
+    },
+    {
+      "query": "How often do I need to submit financial statements?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.2,
+        "score_analysis": "Max: 0.033, Avg: 0.028",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03333333507180214,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.032522473484277725,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.032522473484277725,
+            "page": 174,
+            "topics_found": [
+              "financial",
+              "submission"
+            ],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Financial reporting frequency"
+    },
+    {
+      "query": "What are my representations and warranties as a seller?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.030, Avg: 0.029",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.030477948486804962,
+            "page": 55,
+            "topics_found": [
+              "representations",
+              "warranties"
+            ],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 2,
+            "score": 0.029206350445747375,
+            "page": 55,
+            "topics_found": [
+              "representations",
+              "warranties",
+              "obligations"
+            ],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 3,
+            "score": 0.028861789032816887,
+            "page": 55,
+            "topics_found": [
+              "representations",
+              "warranties"
+            ],
+            "title": "Servicing Marketplace "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Rep and warranty obligations"
+    },
+    {
+      "query": "Can Fannie Mae audit my loan files and operations?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.033, Avg: 0.029",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 98,
+            "topics_found": [
+              "audit",
+              "examination",
+              "files"
+            ],
+            "title": "Establishing Loan Files "
+          },
+          {
+            "rank": 2,
+            "score": 0.03279569745063782,
+            "page": 98,
+            "topics_found": [
+              "files"
+            ],
+            "title": "Establishing Loan Files "
+          },
+          {
+            "rank": 3,
+            "score": 0.03226646035909653,
+            "page": 98,
+            "topics_found": [
+              "files"
+            ],
+            "title": "Establishing Loan Files "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Audit and examination rights"
+    },
+    {
+      "query": "What's the minimum net worth requirement to be a seller?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.033, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03333333507180214,
+            "page": 174,
+            "topics_found": [
+              "net worth",
+              "minimum",
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.032522473484277725,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.032522473484277725,
+            "page": 174,
+            "topics_found": [
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Net worth requirements"
+    },
+    {
+      "query": "How do I report a significant change in my business?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.031, Avg: 0.025",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03128054738044739,
+            "page": 5,
+            "topics_found": [
+              "business"
+            ],
+            "title": "Business Structures "
+          },
+          {
+            "rank": 2,
+            "score": 0.030886195600032806,
+            "page": 174,
+            "topics_found": [
+              "changes"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.029012346640229225,
+            "page": 174,
+            "topics_found": [
+              "business"
+            ],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Change notification requirements"
+    },
+    {
+      "query": "What happens if I can't repurchase a defective loan?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.031, Avg: 0.027",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03067915514111519,
+            "page": 69,
+            "topics_found": [
+              "repurchase"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          },
+          {
+            "rank": 2,
+            "score": 0.029386531561613083,
+            "page": 69,
+            "topics_found": [
+              "repurchase",
+              "remedies"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          },
+          {
+            "rank": 3,
+            "score": 0.026263296604156494,
+            "page": 69,
+            "topics_found": [
+              "repurchase",
+              "remedies"
+            ],
+            "title": "Sanctions, Suspensions, and Terminations "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Repurchase inability consequences"
+    },
+    {
+      "query": "Do I need to maintain a warehouse line of credit?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.032, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03229166567325592,
+            "page": 525,
+            "topics_found": [
+              "credit"
+            ],
+            "title": "DU Credit Report Analysis "
+          },
+          {
+            "rank": 2,
+            "score": 0.028218695893883705,
+            "page": 477,
+            "topics_found": [
+              "credit"
+            ],
+            "title": "Credit Utilization "
+          },
+          {
+            "rank": 3,
+            "score": 0.025925926864147186,
+            "page": 525,
+            "topics_found": [
+              "credit",
+              "requirements"
+            ],
+            "title": "DU Credit Report Analysis "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Warehouse credit requirements"
+    },
+    {
+      "query": "Can I sell my servicing rights to another company?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.028, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.027757078409194946,
+            "page": 174,
+            "topics_found": [
+              "servicing"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.026511315256357193,
+            "page": 174,
+            "topics_found": [
+              "servicing",
+              "transfer"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.026151316240429878,
+            "page": 11,
+            "topics_found": [
+              "servicing"
+            ],
+            "title": "Best Eﬀorts Commitment Terms, Amounts, and Other Requirement"
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Servicing rights transfer"
+    },
+    {
+      "query": "What training does Fannie Mae require for my staff?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.6,
+        "score_analysis": "Max: 0.032, Avg: 0.027",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03154495730996132,
+            "page": 174,
+            "topics_found": [
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 2,
+            "score": 0.030000001192092896,
+            "page": 174,
+            "topics_found": [
+              "requirements"
+            ],
+            "title": "Notarization Standards "
+          },
+          {
+            "rank": 3,
+            "score": 0.029286926612257957,
+            "page": 174,
+            "topics_found": [],
+            "title": "Notarization Standards "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Staff training requirements"
+    },
+    {
+      "query": "How do I get approved to sell HomeReady loans?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.031, Avg: 0.023",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03128054738044739,
+            "page": 758,
+            "topics_found": [
+              "approval"
+            ],
+            "title": "HomeStyle Renovation Mortgages "
+          },
+          {
+            "rank": 2,
+            "score": 0.025567753240466118,
+            "page": 10,
+            "topics_found": [
+              "HomeReady",
+              "requirements"
+            ],
+            "title": "Massachusetts Resale Restriction Loan Eligibility Requiremen"
+          },
+          {
+            "rank": 3,
+            "score": 0.02395833283662796,
+            "page": 758,
+            "topics_found": [
+              "requirements"
+            ],
+            "title": "HomeStyle Renovation Mortgages "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Product-specific approvals"
+    },
+    {
+      "query": "What's my liability if a borrower sues over loan defects?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.4,
+        "score_analysis": "Max: 0.028, Avg: 0.021",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.02753623202443123,
+            "page": 525,
+            "topics_found": [
+              "liability"
+            ],
+            "title": "DU Credit Report Analysis "
+          },
+          {
+            "rank": 2,
+            "score": 0.021684587001800537,
+            "page": 55,
+            "topics_found": [],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 3,
+            "score": 0.018455296754837036,
+            "page": 69,
+            "topics_found": [],
+            "title": "Sanctions, Suspensions, and Terminations "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Legal liability questions"
+    },
+    {
+      "query": "Can I use automated valuation models instead of appraisals?",
+      "target_index": "doing_business",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.031, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03055037185549736,
+            "page": 7,
+            "topics_found": [
+              "appraisal"
+            ],
+            "title": "Hybrid Appraisals "
+          },
+          {
+            "rank": 2,
+            "score": 0.026655348017811775,
+            "page": 597,
+            "topics_found": [
+              "valuation",
+              "appraisal"
+            ],
+            "title": "Cost and Income Approach to Value "
+          },
+          {
+            "rank": 3,
+            "score": 0.025218810886144638,
+            "page": 534,
+            "topics_found": [
+              "valuation",
+              "appraisal"
+            ],
+            "title": "Unacceptable Appraisal Practices "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Valuation method alternatives"
+    },
+    {
+      "query": "This borrower wants to put down 5%, is that enough?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.6,
+        "score_analysis": "Max: 0.033, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03253968432545662,
+            "page": 317,
+            "topics_found": [
+              "down payment",
+              "LTV",
+              "ratio"
+            ],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 2,
+            "score": 0.02889344096183777,
+            "page": 4,
+            "topics_found": [
+              "LTV",
+              "ratio"
+            ],
+            "title": "Loan-to-Value (LTV) Ratios "
+          },
+          {
+            "rank": 3,
+            "score": 0.027820121496915817,
+            "page": 734,
+            "topics_found": [
+              "down payment",
+              "minimum"
+            ],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Down payment adequacy question"
+    },
+    {
+      "query": "The borrower is self-employed and doesn't have W-2s, what can I use?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.031, Avg: 0.030",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.0314980149269104,
+            "page": 377,
+            "topics_found": [
+              "income",
+              "documentation"
+            ],
+            "title": "Income Calculator "
+          },
+          {
+            "rank": 2,
+            "score": 0.03128054738044739,
+            "page": 377,
+            "topics_found": [
+              "income",
+              "documentation"
+            ],
+            "title": "Income Calculator "
+          },
+          {
+            "rank": 3,
+            "score": 0.03055555745959282,
+            "page": 377,
+            "topics_found": [
+              "self-employed",
+              "tax returns",
+              "income",
+              "documentation"
+            ],
+            "title": "Income Calculator "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Alternative income documentation"
+    },
+    {
+      "query": "Is this condo eligible for a Fannie Mae loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.025, Avg: 0.022",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.024666666984558105,
+            "page": 681,
+            "topics_found": [
+              "eligibility"
+            ],
+            "title": "Full Review Process "
+          },
+          {
+            "rank": 2,
+            "score": 0.022283272817730904,
+            "page": 317,
+            "topics_found": [
+              "condo",
+              "property"
+            ],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 3,
+            "score": 0.021129030734300613,
+            "page": 317,
+            "topics_found": [
+              "property",
+              "eligibility",
+              "requirements"
+            ],
+            "title": "Principal Curtailments "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Property type eligibility question"
+    },
+    {
+      "query": "DU gave me an approve eligible, what docs do I need now?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.032, Avg: 0.030",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.0320020467042923,
+            "page": 5,
+            "topics_found": [
+              "DU"
+            ],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 2,
+            "score": 0.03181818127632141,
+            "page": 317,
+            "topics_found": [
+              "DU",
+              "documentation",
+              "requirements"
+            ],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 3,
+            "score": 0.0314980149269104,
+            "page": 459,
+            "topics_found": [
+              "DU",
+              "documentation",
+              "requirements"
+            ],
+            "title": "Requirements for Certain Assets in DU "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Post-DU documentation requirements"
+    },
+    {
+      "query": "Can this borrower buy a second home with this income?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.031, Avg: 0.027",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.0314980149269104,
+            "page": 370,
+            "topics_found": [
+              "income"
+            ],
+            "title": "Other Sources of Income "
+          },
+          {
+            "rank": 2,
+            "score": 0.03095238283276558,
+            "page": 178,
+            "topics_found": [
+              "second home",
+              "occupancy",
+              "income"
+            ],
+            "title": "Occupancy Types "
+          },
+          {
+            "rank": 3,
+            "score": 0.029213953763246536,
+            "page": 178,
+            "topics_found": [
+              "second home",
+              "occupancy",
+              "income"
+            ],
+            "title": "Occupancy Types "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Second home purchase eligibility"
+    },
+    {
+      "query": "They want to cash out 80k in their refi, is that allowed?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.031",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03279569745063782,
+            "page": 196,
+            "topics_found": [
+              "cash-out",
+              "requirements"
+            ],
+            "title": "Limited Cash-Out Reﬁnance Transactions "
+          },
+          {
+            "rank": 2,
+            "score": 0.03205128386616707,
+            "page": 196,
+            "topics_found": [
+              "cash-out"
+            ],
+            "title": "Limited Cash-Out Reﬁnance Transactions "
+          },
+          {
+            "rank": 3,
+            "score": 0.03201844170689583,
+            "page": 196,
+            "topics_found": [
+              "cash-out"
+            ],
+            "title": "Limited Cash-Out Reﬁnance Transactions "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Cash-out refinance limits"
+    },
+    {
+      "query": "The appraisal came in low, can I still do this loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.033, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03279569745063782,
+            "page": 952,
+            "topics_found": [
+              "appraisal"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 2,
+            "score": 0.025974027812480927,
+            "page": 952,
+            "topics_found": [],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 3,
+            "score": 0.025362320244312286,
+            "page": 1183,
+            "topics_found": [
+              "appraisal",
+              "value",
+              "LTV"
+            ],
+            "title": "Servicing Marketplace "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Appraisal value impact on loan"
+    },
+    {
+      "query": "What's the debt-to-income limit for this loan program?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.030, Avg: 0.025",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.029957523569464684,
+            "page": 4,
+            "topics_found": [
+              "ratio"
+            ],
+            "title": "Loan-to-Value (LTV) Ratios "
+          },
+          {
+            "rank": 2,
+            "score": 0.02955133654177189,
+            "page": 788,
+            "topics_found": [
+              "ratio"
+            ],
+            "title": "Community Seconds Loan Eligibility "
+          },
+          {
+            "rank": 3,
+            "score": 0.02673611044883728,
+            "page": 370,
+            "topics_found": [
+              "ratio"
+            ],
+            "title": "Other Sources of Income "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "DTI ratio requirements"
+    },
+    {
+      "query": "The borrower has a bankruptcy from 3 years ago, can they qualify?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.031",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 484,
+            "topics_found": [
+              "bankruptcy",
+              "credit",
+              "waiting period"
+            ],
+            "title": "Authorized Users of Credit "
+          },
+          {
+            "rank": 2,
+            "score": 0.03279569745063782,
+            "page": 484,
+            "topics_found": [
+              "bankruptcy",
+              "credit"
+            ],
+            "title": "Authorized Users of Credit "
+          },
+          {
+            "rank": 3,
+            "score": 0.03226646035909653,
+            "page": 484,
+            "topics_found": [
+              "bankruptcy",
+              "credit",
+              "waiting period"
+            ],
+            "title": "Authorized Users of Credit "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Credit history qualification question"
+    },
+    {
+      "query": "Do I need to escrow taxes and insurance on this loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.4,
+        "score_analysis": "Max: 0.033, Avg: 0.025",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 1183,
+            "topics_found": [],
+            "title": "Servicing Marketplace "
+          },
+          {
+            "rank": 2,
+            "score": 0.029462365433573723,
+            "page": 190,
+            "topics_found": [
+              "escrow",
+              "taxes"
+            ],
+            "title": "Purchase Transactions "
+          },
+          {
+            "rank": 3,
+            "score": 0.022474315017461777,
+            "page": 8,
+            "topics_found": [],
+            "title": "Texas Section 50(a)(6) Loan Underwriting, Collateral, and Cl"
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Escrow requirements question"
+    },
+    {
+      "query": "Can I approve a loan for someone with no credit score?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.032, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03201844170689583,
+            "page": 466,
+            "topics_found": [
+              "credit score"
+            ],
+            "title": "General Requirements for Credit Scores "
+          },
+          {
+            "rank": 2,
+            "score": 0.0320020467042923,
+            "page": 466,
+            "topics_found": [
+              "credit score"
+            ],
+            "title": "General Requirements for Credit Scores "
+          },
+          {
+            "rank": 3,
+            "score": 0.0320020467042923,
+            "page": 466,
+            "topics_found": [
+              "credit score"
+            ],
+            "title": "General Requirements for Credit Scores "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "No credit score borrower eligibility"
+    },
+    {
+      "query": "The borrower's employment verification came back negative, now what?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.032, Avg: 0.029",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03205128386616707,
+            "page": 377,
+            "topics_found": [
+              "documentation"
+            ],
+            "title": "Income Calculator "
+          },
+          {
+            "rank": 2,
+            "score": 0.03055037185549736,
+            "page": 370,
+            "topics_found": [
+              "employment"
+            ],
+            "title": "Other Sources of Income "
+          },
+          {
+            "rank": 3,
+            "score": 0.029206350445747375,
+            "page": 317,
+            "topics_found": [
+              "employment",
+              "documentation"
+            ],
+            "title": "Principal Curtailments "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Employment verification issues"
+    },
+    {
+      "query": "Is this manufactured home eligible for financing?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.032, Avg: 0.030",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03205128386616707,
+            "page": 734,
+            "topics_found": [
+              "manufactured",
+              "home",
+              "eligibility"
+            ],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          },
+          {
+            "rank": 2,
+            "score": 0.0317460335791111,
+            "page": 734,
+            "topics_found": [
+              "manufactured",
+              "home",
+              "eligibility"
+            ],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          },
+          {
+            "rank": 3,
+            "score": 0.030886195600032806,
+            "page": 734,
+            "topics_found": [
+              "manufactured",
+              "home",
+              "eligibility"
+            ],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Manufactured home eligibility"
+    },
+    {
+      "query": "The borrower wants to finance their closing costs, can they?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.2,
+        "score_analysis": "Max: 0.032, Avg: 0.029",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.032258063554763794,
+            "page": 734,
+            "topics_found": [],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          },
+          {
+            "rank": 2,
+            "score": 0.03205128386616707,
+            "page": 438,
+            "topics_found": [],
+            "title": "Grants and Lender Contributions "
+          },
+          {
+            "rank": 3,
+            "score": 0.03015873208642006,
+            "page": 450,
+            "topics_found": [
+              "financing"
+            ],
+            "title": "Credit Card Financing and Reward Points "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Closing cost financing question"
+    },
+    {
+      "query": "What's the maximum loan amount I can approve in this county?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.031, Avg: 0.025",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03125,
+            "page": 788,
+            "topics_found": [
+              "loan"
+            ],
+            "title": "Community Seconds Loan Eligibility "
+          },
+          {
+            "rank": 2,
+            "score": 0.02916666865348816,
+            "page": 734,
+            "topics_found": [
+              "loan",
+              "limits"
+            ],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          },
+          {
+            "rank": 3,
+            "score": 0.023196162655949593,
+            "page": 681,
+            "topics_found": [
+              "loan"
+            ],
+            "title": "Full Review Process "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Loan limit question"
+    },
+    {
+      "query": "The property is in a flood zone, what do I need to do?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.029, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.029462365433573723,
+            "page": 952,
+            "topics_found": [
+              "insurance"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 2,
+            "score": 0.029213953763246536,
+            "page": 952,
+            "topics_found": [
+              "flood",
+              "insurance"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 3,
+            "score": 0.02871485985815525,
+            "page": 952,
+            "topics_found": [
+              "flood",
+              "insurance"
+            ],
+            "title": "Shared Equity Overview "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Flood zone property requirements"
+    },
+    {
+      "query": "Can I approve a loan with gift funds for the down payment?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.030",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03306011110544205,
+            "page": 434,
+            "topics_found": [
+              "gift",
+              "funds",
+              "down payment"
+            ],
+            "title": "Personal Gifts "
+          },
+          {
+            "rank": 2,
+            "score": 0.03131881356239319,
+            "page": 434,
+            "topics_found": [
+              "gift",
+              "funds",
+              "down payment",
+              "documentation"
+            ],
+            "title": "Personal Gifts "
+          },
+          {
+            "rank": 3,
+            "score": 0.03125,
+            "page": 459,
+            "topics_found": [
+              "funds"
+            ],
+            "title": "Requirements for Certain Assets in DU "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Gift fund usage question"
+    },
+    {
+      "query": "The borrower is getting divorced, can we still close this loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.4,
+        "score_analysis": "Max: 0.030, Avg: 0.023",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.030117753893136978,
+            "page": 734,
+            "topics_found": [],
+            "title": "Loan Eligibility for Co-op Share Loans "
+          },
+          {
+            "rank": 2,
+            "score": 0.024027029052376747,
+            "page": 484,
+            "topics_found": [],
+            "title": "Authorized Users of Credit "
+          },
+          {
+            "rank": 3,
+            "score": 0.02222222276031971,
+            "page": 484,
+            "topics_found": [],
+            "title": "Authorized Users of Credit "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Divorce impact on loan approval"
+    },
+    {
+      "query": "What documentation do I need for rental income?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.032, Avg: 0.030",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03229166567325592,
+            "page": 346,
+            "topics_found": [
+              "rental",
+              "income",
+              "documentation"
+            ],
+            "title": "Rental Income "
+          },
+          {
+            "rank": 2,
+            "score": 0.03229166567325592,
+            "page": 346,
+            "topics_found": [
+              "rental",
+              "income",
+              "documentation"
+            ],
+            "title": "Rental Income "
+          },
+          {
+            "rank": 3,
+            "score": 0.03154495730996132,
+            "page": 346,
+            "topics_found": [
+              "rental",
+              "income"
+            ],
+            "title": "Rental Income "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Rental income documentation"
+    },
+    {
+      "query": "The property needs repairs, can I include that in the loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.0,
+        "score_analysis": "Max: 0.029, Avg: 0.022",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.029213953763246536,
+            "page": 317,
+            "topics_found": [],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 2,
+            "score": 0.021001344546675682,
+            "page": 317,
+            "topics_found": [],
+            "title": "Principal Curtailments "
+          },
+          {
+            "rank": 3,
+            "score": 0.019792035222053528,
+            "page": 952,
+            "topics_found": [],
+            "title": "Shared Equity Overview "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Property repair financing"
+    },
+    {
+      "query": "How do I calculate income for a borrower with bonus pay?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.028",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03333333507180214,
+            "page": 370,
+            "topics_found": [
+              "bonus",
+              "income"
+            ],
+            "title": "Other Sources of Income "
+          },
+          {
+            "rank": 2,
+            "score": 0.03109932318329811,
+            "page": 324,
+            "topics_found": [
+              "bonus",
+              "income",
+              "calculation"
+            ],
+            "title": "General Income Information "
+          },
+          {
+            "rank": 3,
+            "score": 0.027236653491854668,
+            "page": 403,
+            "topics_found": [
+              "income"
+            ],
+            "title": "Analyzing Proﬁt and Loss Statements "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Bonus income calculation"
+    },
+    {
+      "query": "The borrower wants to assume the existing mortgage, is that possible?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.6,
+        "score_analysis": "Max: 0.030, Avg: 0.025",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.030180182307958603,
+            "page": 952,
+            "topics_found": [
+              "existing",
+              "mortgage"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 2,
+            "score": 0.029726775363087654,
+            "page": 196,
+            "topics_found": [
+              "transfer"
+            ],
+            "title": "Limited Cash-Out Reﬁnance Transactions "
+          },
+          {
+            "rank": 3,
+            "score": 0.026438310742378235,
+            "page": 952,
+            "topics_found": [],
+            "title": "Shared Equity Overview "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Mortgage assumption question"
+    },
+    {
+      "query": "What's the minimum credit score for a conventional loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 0.8,
+        "score_analysis": "Max: 0.033, Avg: 0.032",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03333333507180214,
+            "page": 466,
+            "topics_found": [
+              "credit",
+              "score",
+              "minimum"
+            ],
+            "title": "General Requirements for Credit Scores "
+          },
+          {
+            "rank": 2,
+            "score": 0.032786883413791656,
+            "page": 466,
+            "topics_found": [
+              "credit",
+              "score",
+              "minimum"
+            ],
+            "title": "General Requirements for Credit Scores "
+          },
+          {
+            "rank": 3,
+            "score": 0.0320020467042923,
+            "page": 466,
+            "topics_found": [
+              "credit",
+              "score"
+            ],
+            "title": "General Requirements for Credit Scores "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Credit score requirements"
+    },
+    {
+      "query": "Can the borrower use retirement funds for their down payment?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.033, Avg: 0.031",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03333333507180214,
+            "page": 431,
+            "topics_found": [
+              "retirement",
+              "funds",
+              "down payment"
+            ],
+            "title": "Retirement Accounts "
+          },
+          {
+            "rank": 2,
+            "score": 0.03125763311982155,
+            "page": 441,
+            "topics_found": [
+              "funds"
+            ],
+            "title": "Employer Assistance "
+          },
+          {
+            "rank": 3,
+            "score": 0.03125,
+            "page": 434,
+            "topics_found": [
+              "funds",
+              "down payment"
+            ],
+            "title": "Personal Gifts "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Retirement fund usage"
+    },
+    {
+      "query": "The title report shows an easement, does that affect the loan?",
+      "target_index": "loan_origination",
+      "analysis": {
+        "quality_rating": "Very Poor",
+        "topic_coverage": 1.0,
+        "score_analysis": "Max: 0.032, Avg: 0.026",
+        "relevance_details": [
+          {
+            "rank": 1,
+            "score": 0.03159204125404358,
+            "page": 952,
+            "topics_found": [
+              "easement",
+              "title",
+              "property"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 2,
+            "score": 0.027263008058071136,
+            "page": 952,
+            "topics_found": [
+              "title",
+              "property"
+            ],
+            "title": "Shared Equity Overview "
+          },
+          {
+            "rank": 3,
+            "score": 0.02577400580048561,
+            "page": 952,
+            "topics_found": [
+              "title"
+            ],
+            "title": "Shared Equity Overview "
+          }
+        ],
+        "total_results": 5
+      },
+      "description": "Title issue impact on loan"
+    }
+  ],
+  "precision_results": [
+    {
+      "query": "A1-1-01 Application and Approval of Seller/Servicer",
+      "expected_section": "Chapter A1-1",
+      "expected_index": "doing_business",
+      "description": "Exact section reference test",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    },
+    {
+      "query": "B2-1.2-01 Loan-to-Value LTV Ratios",
+      "expected_section": "Section B2-1.2",
+      "expected_index": "loan_origination",
+      "description": "Exact section reference test",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    },
+    {
+      "query": "B3-2-02 DU Validation Service",
+      "expected_section": "Chapter B3-2",
+      "expected_index": "loan_origination",
+      "description": "Desktop Underwriter specific section",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    },
+    {
+      "query": "Part A Doing Business with Fannie Mae",
+      "expected_section": "Part A",
+      "expected_index": "doing_business",
+      "description": "High-level part categorization",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    },
+    {
+      "query": "Part B Origination Through Closing",
+      "expected_section": "Part B",
+      "expected_index": "loan_origination",
+      "description": "High-level part categorization",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    },
+    {
+      "query": "Subpart B3 Underwriting Borrowers income assessment",
+      "expected_section": "Subpart B3",
+      "expected_index": "loan_origination",
+      "description": "Subpart-level precision test",
+      "section_matches": 0,
+      "total_results": 4,
+      "precision_score": 0.0
+    }
+  ]
+}
